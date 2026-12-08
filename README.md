@@ -139,7 +139,7 @@
 | 3 | [Python for Data Science, AI & Development](https://www.coursera.org/learn/python-for-applied-data-science-ai) | IBM | [Certificate](https://coursera.org/verify/W635CHU6H57H) | [PDF](PDF/Coursera_W635CHU6H57H.pdf) |
 | 4 | [Python Project for Data Engineering](https://www.coursera.org/learn/python-project-for-data-engineering) | IBM | [Certificate](https://coursera.org/verify/TN49XR7ZXYQ4) | [PDF](PDF/Coursera-TN49XR7ZXYQ4.pdf) |
 | 5 | [Databases and SQL for Data Science with Python](https://www.coursera.org/learn/sql-data-science) | IBM | [Certificate](https://coursera.org/verify/9Z34V78L3392) | [PDF](PDF/Coursera_9Z34V78L3392.pdf) |
-| 6 | [Hands-on Introduction to Linux Commands and Shell Scripting](https://www.coursera.org/learn/hands-on-introduction-to-linux-commands-and-shell-scripting) | IBM | *Pending* | — |
+| 6 | [Hands-on Introduction to Linux Commands and Shell Scripting](https://www.coursera.org/learn/hands-on-introduction-to-linux-commands-and-shell-scripting) | IBM | [Certificate](https://coursera.org/verify/56M16RQDGXQ2) | [PDF](PDF/Coursera-56M16RQDGXQ2.pdf) |
 | 7 | [ETL and Data Pipelines with Shell, Airflow and Kafka](https://www.coursera.org/learn/etl-and-data-pipelines-shell-airflow-kafka) | IBM | *Pending* | — |
 | 8 | [Data Warehouse Fundamentals](https://www.coursera.org/learn/data-warehouse-fundamentals) | IBM | *Pending* | — |
 | 9 | [Relational Database Administration (DBA)](https://www.coursera.org/learn/relational-database-administration) | IBM | *Pending* | — |
