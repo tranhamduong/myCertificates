@@ -167,7 +167,7 @@ c. [AI Agents and MLOps for Production-Ready AI](https://www.coursera.org/learn/
 1. [Introduction to Data Engineering](https://www.coursera.org/learn/introduction-to-data-engineering) - IBM - [Certificate](https://coursera.org/verify/RHR11J7KS48W) - [PDF](PDF/Coursera_RHR11J7KS48W.pdf)
 2. [Introduction to Relational Databases (RDBMS)](https://www.coursera.org/learn/introduction-to-relational-databases) - IBM - [Certificate](https://coursera.org/verify/D0TCWER5RTSC) - [PDF](PDF/Coursera-D0TCWER5RTSC.pdf)
 3. [Python for Data Science, AI & Development](https://www.coursera.org/learn/python-for-applied-data-science-ai) - IBM - [Certificate](https://coursera.org/verify/W635CHU6H57H) - [PDF](PDF/Coursera_W635CHU6H57H.pdf)
-4. [Foundations of Model Optimization and Deep Learning](https://www.coursera.org/learn/python-project-for-data-engineering) - IBM - 
+4. [Python Project for Data Engineering](https://www.coursera.org/learn/python-project-for-data-engineering) - IBM - [Certificate](https://coursera.org/verify/TN49XR7ZXYQ4) - [PDF/Coursera-TN49XR7ZXYQ4.pdf]
 5. [Databases and SQL for Data Science with Python](https://www.coursera.org/learn/sql-data-science) - IBM - [Certificate](https://coursera.org/verify/9Z34V78L3392) - [PDF](PDF/Coursera_9Z34V78L3392.pdf)
 6. [Hands-on Introduction to Linux Commands and Shell Scripting](https://www.coursera.org/learn/hands-on-introduction-to-linux-commands-and-shell-scripting) - IBM - 
 7. [ETL and Data Pipelines with Shell, Airflow and Kafka](https://www.coursera.org/learn/etl-and-data-pipelines-shell-airflow-kafka) - IBM - 
