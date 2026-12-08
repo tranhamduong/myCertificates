@@ -129,7 +129,7 @@
 | e | [Graph Analytics for Big Data](https://www.coursera.org/learn/big-data-graph-analytics) | UCSanDiego | [Certificate](https://coursera.org/verify/6AXJV54LW3ES) | [PDF](PDF/Coursera_6AXJV54LW3ES.pdf) |
 | f | [Big Data - Capstone Project](https://www.coursera.org/learn/big-data-project) | UCSanDiego | [Certificate](https://coursera.org/verify/LEQJKRM46YRK) | [PDF](PDF/Coursera_LEQJKRM46YRK.pdf) |
 
-#### 2.4. IBM Relational Database Administrator with GenAI Professional Certificate *(In Progress: 5/11)*
+#### 2.4. IBM Relational Database Administrator with GenAI Professional Certificate *(In Progress: 6/11)*
 **Provider:** IBM
 
 | # | Course | Provider | Certificate | PDF |
